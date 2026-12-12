@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://ckuqbbajyj2qo"]
+
+[ext_resource type="Script" uid="uid://dvayuxaqsgu1n" path="res://main_menu.gd" id="1_06t4h"]
+
+[node name="MainMenu" type="Control" unique_id=1309264828]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_06t4h")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=50246590]
+layout_mode = 0
+offset_left = 376.0
+offset_top = 224.0
+offset_right = 776.0
+offset_bottom = 424.0
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1692478343]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "CORE DRILLER"
+horizontal_alignment = 1
+
+[node name="ArcadeModeButton" type="Button" parent="VBoxContainer" unique_id=1451325524]
+layout_mode = 2
+focus_neighbor_top = NodePath("../ExitButton")
+focus_neighbor_bottom = NodePath("../ChillModeButton")
+theme_override_font_sizes/font_size = 18
+text = "Deep Dive!"
+
+[node name="ChillModeButton" type="Button" parent="VBoxContainer" unique_id=923293170]
+layout_mode = 2
+focus_neighbor_top = NodePath("../ArcadeModeButton")
+focus_neighbor_bottom = NodePath("../UpgradeButton")
+text = "Dive Simulation"
+
+[node name="UpgradeButton" type="Button" parent="VBoxContainer" unique_id=173011073]
+layout_mode = 2
+focus_neighbor_top = NodePath("../ChillModeButton")
+focus_neighbor_bottom = NodePath("../AchievementButton")
+text = "Drill Modulation"
+
+[node name="AchievementButton" type="Button" parent="VBoxContainer" unique_id=768046740]
+layout_mode = 2
+focus_neighbor_top = NodePath("../UpgradeButton")
+focus_neighbor_bottom = NodePath("../ExitButton")
+text = "Heroic Deeds"
+
+[node name="ExitButton" type="Button" parent="VBoxContainer" unique_id=1287331950]
+layout_mode = 2
+focus_neighbor_top = NodePath("../AchievementButton")
+focus_neighbor_bottom = NodePath("../ArcadeModeButton")
+theme_override_font_sizes/font_size = 18
+text = "I Quit!"
+
+[connection signal="pressed" from="VBoxContainer/ArcadeModeButton" to="." method="_on_arcade_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/ChillModeButton" to="." method="_on_chill_mode_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/UpgradeButton" to="." method="_on_upgrade_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/AchievementButton" to="." method="_on_achievement_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]

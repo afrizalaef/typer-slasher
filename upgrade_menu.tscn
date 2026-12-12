@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://b0cbocrap7s2p"]
+
+[ext_resource type="Script" uid="uid://dant2jpk42ikd" path="res://upgrade_menu.gd" id="1_qvtwy"]
+
+[node name="UpgradeMenu" type="Control" unique_id=1660577594]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qvtwy")
+
+[node name="Title" type="Label" parent="." unique_id=1257338171]
+layout_mode = 0
+offset_left = 511.0
+offset_top = 20.0
+offset_right = 637.0
+offset_bottom = 43.0
+text = "Drill Modulation"
+
+[node name="BackButton" type="Button" parent="." unique_id=1748419019]
+layout_mode = 0
+offset_left = 534.0
+offset_top = 581.0
+offset_right = 631.0
+offset_bottom = 612.0
+text = "Back To HQ"
+
+[node name="WalletLabel" type="Label" parent="." unique_id=457750405]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 51.0
+offset_top = 20.0
+offset_right = 245.0
+offset_bottom = 43.0
+text = "Lubrichor Owned : 0"
+
+[node name="SkipPower" type="Button" parent="." unique_id=1206196218]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 485.0
+offset_top = 231.0
+offset_right = 671.0
+offset_bottom = 331.0
+text = "Emergency Accelerator
+(Cost 2)"
+
+[node name="TimeCapPower" type="Button" parent="." unique_id=100517724]
+layout_mode = 0
+offset_left = 833.0
+offset_top = 234.0
+offset_right = 1038.0
+offset_bottom = 327.0
+text = "Extended Fuel Tank
+(Cost X)"
+
+[node name="InventoryLabel" type="Label" parent="." unique_id=1343333070]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 541.0
+offset_top = 346.0
+offset_right = 630.0
+offset_bottom = 369.0
+text = "Owned: 0/3"
+
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

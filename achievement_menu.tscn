@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://dght37hw72e7l"]
+
+[ext_resource type="Script" uid="uid://ctcdv5lnimu0q" path="res://achievement_menu.gd" id="1_73x21"]
+
+[node name="AchievementMenu" type="Control" unique_id=868248558]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_73x21")
+
+[node name="Title" type="Label" parent="." unique_id=1808951129]
+layout_mode = 0
+offset_left = 549.0
+offset_top = 14.0
+offset_right = 668.0
+offset_bottom = 46.0
+theme_override_font_sizes/font_size = 18
+text = "Heroic Deeds"
+
+[node name="BackButton" type="Button" parent="." unique_id=292953185]
+layout_mode = 0
+offset_left = 565.0
+offset_top = 599.0
+offset_right = 662.0
+offset_bottom = 630.0
+text = "Back To HQ"
+
+[node name="FloorProgress" type="RichTextLabel" parent="." unique_id=1337869666]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 55.0
+offset_top = 89.0
+offset_right = 124.0
+offset_bottom = 158.0
+text = "FlorP
+"
+
+[node name="FloorFlawless" type="RichTextLabel" parent="." unique_id=606887013]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 63.0
+offset_top = 150.0
+offset_right = 103.0
+offset_bottom = 190.0
+text = "FlrF"
+
+[node name="UpgradePurchasedNode" type="RichTextLabel" parent="." unique_id=1659746175]
+layout_mode = 0
+offset_left = 59.0
+offset_top = 357.0
+offset_right = 99.0
+offset_bottom = 397.0
+text = "UNodeBought"
+
+[node name="UpgradePurchasedAll" type="RichTextLabel" parent="." unique_id=974730883]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 434.0
+offset_right = 100.0
+offset_bottom = 474.0
+text = "UpDone"
+
+[node name="Mastered" type="RichTextLabel" parent="." unique_id=1360254165]
+layout_mode = 0
+offset_left = 593.0
+offset_top = 533.0
+offset_right = 633.0
+offset_bottom = 573.0
+text = "AllAchievements"
+
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

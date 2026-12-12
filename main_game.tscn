@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://ce12pv3m15pol"]
+
+[ext_resource type="Script" uid="uid://da6pedqx7afab" path="res://main_game.gd" id="1_1oj5k"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1oj5k"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yx7mw"]
+
+[node name="MainGame" type="Control" unique_id=1230851617]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_1oj5k")
+
+[node name="TimerLabel" type="Label" parent="." unique_id=735708019]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 474.0
+offset_top = 33.0
+offset_right = 724.0
+offset_bottom = 83.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=578268082]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(376, 240)
+layout_mode = 0
+offset_left = 292.0
+offset_top = 243.0
+offset_right = 892.0
+offset_bottom = 483.0
+theme_override_font_sizes/normal_font_size = 48
+theme_override_font_sizes/bold_font_size = 48
+theme_override_font_sizes/bold_italics_font_size = 48
+theme_override_font_sizes/italics_font_size = 48
+theme_override_font_sizes/mono_font_size = 48
+bbcode_enabled = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScoreDepthDisplay" type="Label" parent="." unique_id=2060480123]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 381.0
+offset_top = 142.0
+offset_right = 781.0
+offset_bottom = 222.0
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=60534225]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 319.0
+offset_top = 243.0
+offset_right = 919.0
+offset_bottom = 296.0
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1oj5k")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_yx7mw")
+alignment = 1
+secret_character = " "
+
+[node name="Timer" type="Timer" parent="." unique_id=372203910]
